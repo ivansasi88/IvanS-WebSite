@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivansalvatoret1d.pages.dev/sitemap.xml
